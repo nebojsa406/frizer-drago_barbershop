@@ -2,6 +2,7 @@ import { useState } from "react";
 import { toast } from "react-toastify";
 import { deleteOne, getByDate, getAll } from "../../../api/appointments";
 import { AppointmentCard } from "./AppointmentCard.jsx";
+import "../css/AdminAppointmentPanel.css";
 
 
 export function AdminAppointmentPanel( { dateComparison, dateToday } ) {

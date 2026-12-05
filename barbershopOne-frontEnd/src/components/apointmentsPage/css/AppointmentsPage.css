@@ -22,123 +22,6 @@
     padding: 40px 3rem;
 }
 
-.admin-panel-toggle-btn, .disable-time-slot-btn {
-    position: fixed;
-    top: calc(var(--site-header-height) + 25px);
-    left: 3rem;
-    z-index: 61;
-    padding: 8px 12px;
-    border: 1px solid var(--brass-bright);
-    border-radius: 2px;
-    color: var(--ink);
-    background: var(--brass);
-    font-family: 'Space Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    cursor: pointer;
-    transition: background-color .2s ease, color .2s ease;
-}
-
-.admin-panel-toggle-btn:hover,
-.admin-panel-toggle-btn:focus-visible,
-.disable-time-slot-btn:hover,
-.disable-time-slot-btn:focus-visible {
-    color: var(--cream);
-    background: var(--walnut);
-    outline: none;
-}
-.disable-time-slot-btn{
-    top: calc(var(--site-header-height) + 70px);
-    left: 3rem;
-    z-index: 61;
-}
-
-.admin-panel {
-    position: fixed;
-    top: calc(var(--site-header-height) + 62px);
-    left: 50%;
-    z-index: 60;
-    width: min(1300px, calc(100vw - 6rem));
-    min-height: 70vh;
-    box-sizing: border-box;
-    padding: 15px;
-    border: 1px solid var(--hair);
-    border-radius: 6px;
-    background: rgba(28, 23, 18, 0.98);
-    display: flex;
-    align-items: center;
-    justify-content: top;
-    flex-direction: column;
-    transform: translateX(-50%);
-}
-
-.admin-panel h2 {
-    margin: 0;
-    color: var(--cream);
-    font-family: 'Work Sans', sans-serif;
-    font-size: 24px;
-    font-weight: 600;
-    text-transform: lowercase;
-}
-
-.admin-panel-content {
-    flex: 1;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 10px 15px;
-    display: flex;
-    flex-direction: column;
-    justify-content: top;
-    align-items: center;
-}
-
-.apc-buttons-div {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-}
-
-.apc-buttons-div .search-appointment-btn {
-    align-self: center;
-}
-
-.apc-appointments {
-    background: rgb(53, 43, 33);
-    border-radius: 6px;
-    flex: 1;
-    width: 100%;
-    box-sizing: border-box;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: min-content;
-    align-items: start;
-    padding: 15px 15px;
-    margin-top: 15px;
-    scrollbar-color: var(--brass-dim) transparent;
-    scrollbar-width: thin;
-    gap: 7px;
-}
-
-.apc-appointments.has-scroll {
-    max-height: 50vh;
-    overflow-y: auto;
-}
-
-.apc-appointments::-webkit-scrollbar {
-    width: 6px;
-}
-
-.apc-appointments::-webkit-scrollbar-track {
-    background: transparent;
-}
-
-.apc-appointments::-webkit-scrollbar-thumb {
-    background: var(--brass-dim);
-    border-radius: 999px;
-}
-
 .appointment-search {
     background-color: rgba(46, 33, 25, 0.9);
     border-radius: 6px 6px 0 0;
@@ -476,25 +359,6 @@
     overflow-wrap: anywhere;
 }
 
-.appointment-admin-card {
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 16px;
-    min-width: 0;
-    height: auto;
-    overflow-wrap: anywhere;
-    cursor: pointer;
-}
-
-.appointment-admin-card .appointment-results-card-info-div {
-    flex: 0 0 42%;
-}
-
-.appointment-admin-card .appointment-results-card-details {
-    flex: 1 1 0;
-    min-width: 0;
-}
-
 .appointment-card-details-content {
     height: 100px;
     box-sizing: border-box;
@@ -561,27 +425,9 @@
     background: rgba(46, 33, 25, 0.95);
 }
 
-.appointment-results-card.admin-selected-card {
-    border: 2px solid var(--brass-bright);
-    background: rgba(85, 64, 35, 0.92);
-}
-
 .appointment-done {
     border: 1px solid rgb(66, 44, 18);
     background: rgb(29, 24, 18);
-}
-
-.apc-appointments .appointment-results-card p {
-    min-width: 0;
-    max-width: 100%;
-}
-
-.apc-appointments .appointment-results-card p:first-child {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
-    overflow-wrap: anywhere;
 }
 
 .close-appointments-btn {
@@ -630,17 +476,6 @@
 .appoint-page-title-wrapper p,
 .appoint-page-title-wrapper h2 {
     margin: 0;
-}
-
-.break-btn-words {
-    width: 160px;
-    overflow-wrap: break-word;
-    padding: 0;
-}
-
-.search-appointment-btn-on {
-    background-color: rgb(165, 88, 0);
-    box-shadow: inset 0 0 10px 2px rgb(129, 69, 0);
 }
 
 .appoint-page-eyebrow {
@@ -896,100 +731,6 @@
         height: 35px;
         padding: 0;
         align-self: center;
-    }
-
-    .admin-panel-toggle-btn {
-        top: calc(var(--site-header-height) + 33px);
-        left: 1.25rem;
-    }
-
-    .disable-time-slot-btn {
-        top: calc(var(--site-header-height) + 72px);
-        left: 1.25rem;
-    }
-
-    .admin-panel-toggle-btn.admin-toggle-search-open, .disable-time-slot-btn.admin-toggle-search-open {
-        display: none;
-    }
-
-    .admin-panel {
-        top: calc(var(--site-header-height) + 70px);
-        left: 1.25rem;
-        width: calc(100vw - 2.5rem);
-        height: calc(100vh - var(--site-header-height) - 85px);
-        min-height: 320px;
-        max-height: calc(100vh - var(--site-header-height) - 85px);
-        transform: none;
-    }
-
-    .admin-panel-content {
-        padding: 4px 0;
-    }
-
-    .admin-panel h2 {
-        font-size: 20px;
-    }
-
-    .admin-panel>p {
-        margin: 4px 0;
-    }
-
-    .apc-buttons-div {
-        width: 100%;
-        box-sizing: border-box;
-        flex-direction: column;
-        gap: 8px;
-    }
-
-    .apc-buttons-div .appoint-page-date-input,
-    .apc-buttons-div .search-appointment-btn {
-        width: min(100%, 240px);
-    }
-
-    .apc-buttons-div .appoint-page-date-input {
-        padding: 8px 12px;
-    }
-
-    .apc-buttons-div .search-appointment-btn {
-        padding: 4px 10px;
-        height: 24px;
-    }
-
-    .apc-buttons-div .break-btn-words {
-        padding: 4px 6px;
-        font-size: 10px;
-        letter-spacing: 0.04em;
-        white-space: nowrap;
-        overflow-wrap: normal;
-    }
-
-    .apc-appointments {
-        flex: 0 1 auto;
-        width: 100%;
-        box-sizing: border-box;
-        grid-template-columns: minmax(0, 1fr);
-        grid-auto-rows: min-content;
-        align-content: start;
-        margin-top: 8px;
-        padding: 10px;
-    }
-
-    .apc-appointments.has-mobile-scroll {
-        max-height: 380px;
-        overflow-y: auto;
-    }
-
-    .apc-appointments .appointment-results-card {
-        gap: 10px;
-        padding: 8px;
-    }
-
-    .appointment-results-card .appointment-card-details-content {
-        height: 60px;
-    }
-
-    .apc-appointments .appointment-results-card p:first-child {
-        grid-column: 1;
     }
 
     .appointment-search {
